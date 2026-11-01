@@ -28,7 +28,6 @@ header {
     justify-content: center;
     text-align: center;
     align-items: center;
-
 }
 
 header a {
@@ -49,20 +48,23 @@ nav {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    padding: 0;
+    padding: 1%;
     gap: 8rem;
     font-size: 3rem;
     background-color: #000000a2;
 }
 
-nav img {
+img {
     width: 100px;
+    position: absolute;
+    margin: 0% 1% 1% 2%;
 }
 
 nav a {
     text-decoration: none;
     color: white;
     transition: transform 0.3s ease;
+    padding-left: 20px;
 }
 
 nav a:hover {
@@ -147,9 +149,14 @@ footer {
         font-size: 700%;
     }
 
+    img {
+        width: 40px;
+    }
+
     nav {
         font-size: 100%;
         gap: 10%;
+        padding: 2%;
     }
 
     main h1 {
