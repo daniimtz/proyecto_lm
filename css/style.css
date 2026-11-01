@@ -35,7 +35,7 @@ header a {
     text-decoration: none;
     color: #ffffff;
     font-family: 'Rubik Microbe', system-ui;
-    font-size: 8rem;
+    font-size: 1500%;
     text-shadow: 20px 20px 10px #050505;
 }
 
@@ -51,7 +51,7 @@ nav {
     align-items: center;
     padding: 0;
     gap: 8rem;
-    font-size: 2rem;
+    font-size: 3rem;
     background-color: #000000a2;
 }
 
@@ -69,10 +69,23 @@ nav a:hover {
     transform: scale(1.2);
 }
 
-footer {
-    color: white;
+main {
+    font-size: 200%;
+}
+
+main h1 {
     text-align: center;
-    padding: 20px;
+    color: white;
+    margin-top: 4%;
+}
+
+.intro {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 2%;
+    text-align: justify;
 }
 
 article {
@@ -82,13 +95,30 @@ article {
 }
 
 article p {
-    margin: 0 30% 0 30%;
+    margin: 0 10% 0 10%;
 }
 
-blockquote {
-    padding: 15px 20px;
-    margin: 20px 0;
+aside {
+    background-color: #000000a2;
+    border-radius: 5%;
+    border: 2px solid #d0c7f4;
+    padding: 5% 5% 5% 5%;
+}
+
+.comillas {
+    font-family: 'Island Moments', cursive;
     color: #d0c7f4;
+    font-size: 600%;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
+aside blockquote {
+    padding: 0%;
+    color: #d0c7f4;
+    font-size: 120%;
     font-style: italic;
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
@@ -98,4 +128,51 @@ article h1 {
     font-size: 3rem;
     margin-bottom: 20px;
     text-align: center;
+}
+
+footer {
+    color: white;
+    text-align: center;
+    padding: 20px;
+    background-color: #000000a2;
+    font-size: 130%;
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 50%;
+    }
+
+    header a {
+        font-size: 700%;
+    }
+
+    nav {
+        font-size: 100%;
+        gap: 10%;
+    }
+
+    .intro {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        padding: 5%;
+    }
+
+    article {
+        text-align: center;
+    }
+
+    aside {
+        padding: 40% 5% 5% 5%;
+    }
+
+    blockquote {
+        font-size: 100%;
+
+    }
+
+    blockquote p{
+        font-size: 80%;
+        padding: 10%;
+    }
 }
