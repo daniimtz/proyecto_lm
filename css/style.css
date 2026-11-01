@@ -152,6 +152,10 @@ footer {
         gap: 10%;
     }
 
+    main h1 {
+        font-size: 170%;
+    }
+
     .intro {
         display: grid;
         grid-template-columns: 2fr 1fr;
