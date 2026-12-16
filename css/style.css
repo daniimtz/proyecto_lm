@@ -1,3 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
+:root {
+    --separacion: 20px;
+    --fondo: ##0A0A0D;
+    --fondo_tarjeta: #16131D;
+    --morado: #A855F7;
+    --texto: #F4F4F5;
+    --texto_secundario: #A1A1AA;
+}
