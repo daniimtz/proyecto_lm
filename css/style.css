@@ -1,33 +1,8 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Microbe&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Island+Moments&display=swap');
 
-
-/* ========================================
-   01. VARIABLES
-   ======================================== */
-
-:root {
-    --background: #080b13;
-    --surface: #101522;
-    --border: #2a3249;
-
-    --text: #eef1ff;
-    --text-secondary: #b0b9cf;
-    --text-muted: #858faa;
-
-    --cyan: #7de9ff;
-    --purple: #c3a0ff;
-    --green: #81e7c5;
-
-    --font-title: 'Space Grotesk', sans-serif;
-    --font-body: 'Inter', sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
-}
-
-
-/* ========================================
-   02. ESTILOS GENERALES
-   ======================================== */
 
 * {
     margin: 0;
@@ -37,678 +12,178 @@
 
 html {
     scroll-behavior: smooth;
-    color-scheme: dark;
 }
 
 body {
-    background-color: var(--background);
-    color: var(--text);
+    margin: 0;
+    background: linear-gradient(to right, #000000, #2a5298);
+    font-family: 'Quantico', sans-serif;
+}
 
-    font-family: var(--font-body);
-    font-size: 1rem;
-    line-height: 1.6;
-
+header {
+    color: #ffffff;
     min-height: 100vh;
-
+    padding: 20px;
     display: flex;
-    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+header a {
+    text-decoration: none;
+    color: #ffffff;
+    font-family: 'Rubik Microbe', system-ui;
+    font-size: 1500%;
+    text-shadow: 20px 20px 10px #050505;
+}
+
+header a:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 1%;
+    gap: 8rem;
+    font-size: 3rem;
+    background-color: #000000a2;
+}
+
+img {
+    width: 100px;
+    position: absolute;
+    margin: 0% 1% 1% 2%;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: transform 0.3s ease;
+    padding-left: 20px;
+}
+
+nav a:hover {
+    transform: scale(1.2);
 }
 
 main {
-    flex: 1;
-    min-width: 0;
+    font-size: 200%;
 }
 
-a {
-    color: inherit;
-    text-decoration: none;
+main h1 {
+    text-align: center;
+    color: white;
+    margin-top: 4%;
 }
 
-img,
-svg {
-    max-width: 100%;
-    display: block;
-}
-
-h1,
-h2,
-h3 {
-    font-family: var(--font-title);
-}
-
-a:focus-visible {
-    outline: 2px solid var(--cyan);
-    outline-offset: 5px;
-}
-
-::selection {
-    background-color: var(--cyan);
-    color: var(--background);
-}
-
-
-/* ========================================
-   03. CABECERA Y NAVEGACIÓN
-   ======================================== */
-
-.header {
+.intro {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-
-    padding: 1.5rem 5%;
-    gap: 1.5rem;
-
-    background-color: var(--background);
-    border-bottom: 1px solid var(--border);
-}
-
-.logo {
-    font-family: var(--font-mono);
-    font-size: 1.5rem;
-    font-weight: 700;
-    letter-spacing: -1px;
-
-    transition: text-shadow 0.3s ease;
-}
-
-.logo span {
-    color: var(--cyan);
-}
-
-.logo:hover {
-    text-shadow: 0 0 15px #7de9ff80;
-}
-
-.nav {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-
-    gap: 2rem;
-}
-
-.nav a {
-    position: relative;
-
-    font-family: var(--font-mono);
-    font-size: 0.85rem;
-
-    color: var(--text-secondary);
-
-    transition: color 0.2s ease;
-}
-
-.nav a:hover {
-    color: var(--cyan);
-}
-
-.nav a::after {
-    content: '';
-
-    position: absolute;
-    bottom: -6px;
-    left: 0;
-
-    width: 0;
-    height: 1px;
-
-    background-color: var(--cyan);
-
-    transition: width 0.3s ease;
-}
-
-.nav a:hover::after {
-    width: 100%;
-}
-
-
-/* ========================================
-   04. PORTADA PRINCIPAL
-   ======================================== */
-
-.hero {
-    position: relative;
-    overflow: hidden;
-
-    display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-    align-items: center;
-
-    min-height: 480px;
-    padding: 5rem 6%;
-    gap: 2rem;
-
-    background:
-        radial-gradient(
-            ellipse at 83% 45%,
-            #202c59 0%,
-            transparent 55%
-        ),
-        linear-gradient(
-            #151b2a66 1px,
-            transparent 1px
-        ),
-        linear-gradient(
-            90deg,
-            #151b2a66 1px,
-            transparent 1px
-        );
-
-    background-size:
-        auto,
-        30px 30px,
-        30px 30px;
-}
-
-.hero-content {
-    position: relative;
-    z-index: 1;
-
-    animation: fade-in 0.8s ease both;
-}
-
-.eyebrow {
-    color: var(--cyan);
-
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 2px;
-}
-
-.status-dot {
-    display: inline-block;
-
-    width: 8px;
-    height: 8px;
-
-    margin-right: 5px;
-
-    background-color: var(--cyan);
-    border-radius: 50%;
-
-    box-shadow: 0 0 10px var(--cyan);
-
-    animation: status-pulse 2s infinite;
-}
-
-.hero h1 {
-    font-size: clamp(2.5rem, 6vw, 5rem);
-    line-height: 1.05;
-    letter-spacing: -2px;
-
-    margin: 1.5rem 0;
-}
-
-.hero h1 span {
-    color: var(--cyan);
-}
-
-.hero-description {
-    max-width: 450px;
-
-    color: var(--text-secondary);
-    line-height: 1.8;
-}
-
-
-/* ========================================
-   05. CEREBRO DIGITAL
-   ======================================== */
-
-.hero-image {
-    display: flex;
-    align-items: center;
+    flex-direction: row;
     justify-content: center;
-
-    pointer-events: none;
+    align-items: center;
+    padding: 2%;
+    text-align: justify;
 }
 
-.brain {
-    width: 100%;
-    max-width: 450px;
-    height: auto;
-
-    opacity: 0.85;
-
-    filter: drop-shadow(0 0 15px #7de9ff25);
-
-    animation: brain-float 6s ease-in-out infinite;
+article {
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
 }
 
-.brain-ring {
-    transform-origin: 140px 130px;
-
-    animation: rotate-ring 50s linear infinite;
+article p {
+    margin: 0 10% 0 10%;
 }
 
-.brain-nodes {
-    animation: neural-pulse 3s ease-in-out infinite;
+aside {
+    background-color: #000000a2;
+    border-radius: 5%;
+    border: 2px solid #d0c7f4;
+    padding: 5% 5% 5% 5%;
 }
 
-
-/* ========================================
-   06. BOTÓN PRINCIPAL
-   ======================================== */
-
-.cta {
-    display: inline-block;
-
-    margin-top: 1.5rem;
-    padding: 0.9rem 1.4rem;
-
-    background-color: var(--cyan);
-    color: var(--background);
-
-    font-family: var(--font-mono);
-    font-size: 0.8rem;
-    font-weight: 700;
-
-    border-radius: 4px;
-
-    transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
+.comillas {
+    font-family: 'Island Moments', cursive;
+    color: #d0c7f4;
+    font-size: 600%;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
 }
 
-.cta:hover {
-    transform: translateY(-3px);
-
-    box-shadow: 0 0 25px #7de9ff40;
-}
-
-.cta:active {
-    transform: translateY(0);
-}
-
-
-/* ========================================
-   07. MÓDULOS
-   ======================================== */
-
-.modules {
-    max-width: 1440px;
-
-    margin: 0 auto;
-    padding: 3rem 5%;
-
-    scroll-margin-top: 2rem;
-}
-
-.modules h2 {
-    font-size: clamp(1.5rem, 3vw, 2rem);
-
-    margin: 0.5rem 0 1.5rem;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-
-    gap: 1.25rem;
-}
-
-
-/* ========================================
-   08. TARJETAS
-   ======================================== */
-
-.card {
-    --accent: var(--cyan);
-
-    position: relative;
-    overflow: hidden;
-
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-
-    padding: 1.5rem;
-    min-height: 230px;
-
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-
-    transition:
-        transform 0.2s ease,
-        border-color 0.2s ease,
-        box-shadow 0.2s ease;
-}
-
-.card::before {
-    content: '';
-
-    position: absolute;
-    top: 0;
-    left: 0;
-
-    width: 100%;
-    height: 2px;
-
-    background-color: var(--accent);
-
-    transform: scaleX(0);
-    transform-origin: left;
-
-    transition: transform 0.3s ease;
-}
-
-.card:hover,
-.card:focus-visible {
-    transform: translateY(-5px);
-
-    border-color: var(--accent);
-
-    box-shadow: 0 8px 25px #00000040;
-}
-
-.card:hover::before,
-.card:focus-visible::before {
-    transform: scaleX(1);
-}
-
-.neural {
-    --accent: var(--cyan);
-}
-
-.glitch {
-    --accent: var(--purple);
-}
-
-.lab {
-    --accent: var(--green);
-}
-
-.module-number {
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-
-    color: var(--text-muted);
-}
-
-.module-icon {
-    width: 48px;
-    height: 48px;
-
-    color: var(--accent);
-
-    margin: 1.25rem 0;
-
-    transition:
-        transform 0.3s ease,
-        filter 0.3s ease;
-}
-
-.module-icon svg {
-    width: 100%;
-    height: 100%;
-}
-
-.card:hover .module-icon {
-    transform: scale(1.1);
-
-    filter: drop-shadow(0 0 6px var(--accent));
-}
-
-.card h3 {
-    font-size: 1.5rem;
-
-    margin-bottom: 0.5rem;
-}
-
-.card p {
-    color: var(--text-secondary);
-    font-size: 0.9rem;
-
-    margin-bottom: 1.25rem;
-}
-
-.explore {
-    margin-top: auto;
-
-    color: var(--accent);
-
-    font-family: var(--font-mono);
-    font-size: 0.85rem;
-}
-
-
-/* ========================================
-   09. FRASE FINAL
-   ======================================== */
-
-.quote {
-    max-width: 1296px;
-    width: 90%;
-
-    margin: 0 auto 3rem;
-    padding: 1.5rem;
-
-    background-color: var(--surface);
-    border-left: 3px solid var(--cyan);
-
-    color: var(--text-secondary);
-
-    font-family: var(--font-mono);
-    font-size: 0.95rem;
+aside blockquote {
+    padding: 0%;
+    color: #d0c7f4;
+    font-size: 120%;
     font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
 }
 
-
-/* ========================================
-   10. PIE DE PÁGINA
-   ======================================== */
-
-.footer {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-
-    gap: 1rem;
-    padding: 1.5rem 5%;
-
-    border-top: 1px solid var(--border);
-
-    color: var(--text-muted);
-
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+article h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-align: center;
 }
 
-
-/* ========================================
-   11. ANIMACIONES
-   ======================================== */
-
-@keyframes fade-in {
-
-    from {
-        opacity: 0;
-        transform: translateY(15px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+footer {
+    color: white;
+    text-align: center;
+    padding: 20px;
+    background-color: #000000a2;
+    font-size: 130%;
 }
 
-@keyframes status-pulse {
-
-    0%, 100% {
-        opacity: 1;
-        box-shadow: 0 0 10px var(--cyan);
+@media (max-width: 768px) {
+    body {
+        font-size: 50%;
     }
 
-    50% {
-        opacity: 0.5;
-        box-shadow: 0 0 3px var(--cyan);
-    }
-}
-
-@keyframes brain-float {
-
-    0%, 100% {
-        transform: translateY(0);
+    header a {
+        font-size: 700%;
     }
 
-    50% {
-        transform: translateY(-10px);
-    }
-}
-
-@keyframes rotate-ring {
-
-    from {
-        transform: rotate(0deg);
+    img {
+        width: 40px;
     }
 
-    to {
-        transform: rotate(360deg);
-    }
-}
-
-@keyframes neural-pulse {
-
-    0%, 100% {
-        opacity: 1;
+    nav {
+        font-size: 100%;
+        gap: 10%;
+        padding: 2%;
     }
 
-    50% {
-        opacity: 0.45;
-    }
-}
-
-
-/* ========================================
-   12. RESPONSIVE - TABLET
-   ======================================== */
-
-@media (max-width: 900px) {
-
-    .hero {
-        padding: 4rem 5%;
-        min-height: 400px;
+    main h1 {
+        font-size: 170%;
     }
 
-    .nav {
-        gap: 1.25rem;
+    .intro {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        padding: 5%;
     }
 
-    .cards {
-        gap: 0.75rem;
-    }
-
-    .card {
-        padding: 1.25rem;
-    }
-
-}
-
-
-/* ========================================
-   13. RESPONSIVE - MÓVIL
-   ======================================== */
-
-@media (max-width: 600px) {
-
-    .header {
-        flex-direction: column;
-        justify-content: center;
-
-        padding: 1.25rem;
-        gap: 1rem;
-    }
-
-    .nav {
-        justify-content: center;
-
-        gap: 1rem;
-    }
-
-    .nav a {
-        font-size: 0.75rem;
-    }
-
-    .hero {
-        grid-template-columns: minmax(0, 1fr);
-
-        padding: 3rem 6%;
-        min-height: 380px;
-    }
-
-    .hero h1 {
-        font-size: clamp(2.5rem, 9vw, 3.5rem);
-    }
-
-    .hero-image {
-        position: absolute;
-        inset: 0;
-
-        justify-content: flex-end;
-
-        opacity: 0.25;
-    }
-
-    .brain {
-        width: 85%;
-    }
-
-    .eyebrow {
-        font-size: 0.65rem;
-        letter-spacing: 1px;
-    }
-
-    .hero-description {
-        font-size: 0.9rem;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-
-        gap: 1rem;
-    }
-
-    .modules {
-        padding: 2rem 5%;
-    }
-
-    .card {
-        min-height: auto;
-    }
-
-    .quote {
-        font-size: 0.85rem;
-        padding: 1.25rem;
-    }
-
-    .footer {
-        flex-direction: column;
-        align-items: center;
-
+    article {
         text-align: center;
     }
 
-}
-
-
-/* ========================================
-   14. ACCESIBILIDAD
-   ======================================== */
-
-@media (prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
+    aside {
+        padding: 40% 5% 5% 5%;
     }
 
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
+    blockquote {
+        font-size: 100%;
+
     }
 
+    blockquote p{
+        font-size: 80%;
+        padding: 10%;
+    }
 }
