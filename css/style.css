@@ -1,8 +1,4 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Rubik+Microbe&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Island+Moments&display=swap');
-
+es@import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
 * {
     margin: 0;
@@ -138,52 +134,4 @@ footer {
     padding: 20px;
     background-color: #000000a2;
     font-size: 130%;
-}
-
-@media (max-width: 768px) {
-    body {
-        font-size: 50%;
-    }
-
-    header a {
-        font-size: 700%;
-    }
-
-    img {
-        width: 40px;
-    }
-
-    nav {
-        font-size: 100%;
-        gap: 10%;
-        padding: 2%;
-    }
-
-    main h1 {
-        font-size: 170%;
-    }
-
-    .intro {
-        display: grid;
-        grid-template-columns: 2fr 1fr;
-        padding: 5%;
-    }
-
-    article {
-        text-align: center;
-    }
-
-    aside {
-        padding: 40% 5% 5% 5%;
-    }
-
-    blockquote {
-        font-size: 100%;
-
-    }
-
-    blockquote p{
-        font-size: 80%;
-        padding: 10%;
-    }
 }
